@@ -3,3 +3,8 @@ fr:
   text_editauthor_members_scope: Seuls les membres du projet peuvent être désignés comme auteur. Les autres utilisateurs avec un accès global tels que les adminsitrateurs ne seront pas listés.
   permission_edit_issue_author: Modifier l'auteur
   permission_set_original_issue_author: Désigner l'auteur original
+  label_editauthor_authors_scope: Auteurs possibles
+  option_editauthor_project_add_issues: Membres du projet pouvant créer des demandes
+  option_editauthor_any_role: Toute personne ayant un rôle permettant de créer des demandes dans n'importe quel projet
+  option_editauthor_project_members: Tous les membres du projet
+  text_editauthor_authors_scope: Utilisateurs pouvant être choisis comme auteur. La première option est la plus rapide sur les grandes installations.

@@ -3,3 +3,8 @@ de:
   text_editauthor_members_scope: "Nur Projektmitglieder können als Autor verwendet werden. Andere Mitglieder mit globalem Zugriff (wie Administratoren) werden nicht aufgeführt."
   permission_edit_issue_author: "Autor bearbeiten"
   permission_set_original_issue_author: "Autor bei Ticketerstellung auswählen"
+  label_editauthor_authors_scope: Mögliche Autoren
+  option_editauthor_project_add_issues: Projektmitglieder, die Tickets anlegen dürfen
+  option_editauthor_any_role: Alle mit einer Rolle, die in irgendeinem Projekt Tickets anlegen darf
+  option_editauthor_project_members: Alle Projektmitglieder
+  text_editauthor_authors_scope: Welche Benutzer als Autor gewählt werden können. Die erste Option ist auf großen Installationen am schnellsten.
